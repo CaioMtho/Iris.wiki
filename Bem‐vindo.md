@@ -1,5 +1,14 @@
-Iris é um sistema de análise política automatizada. Usando de inteligência artificial, dados abertos da política brasileira e notícias, possibilitamos a fiscalização e aproximação do povo em relação aos seus representantes.
+Bem-vindo a Iris Wiki, aqui será disponibilizada a documentação deste projeto para desenvolvedores, usuários ou quaisquer interessados nos detalhes do desenvolvimento.
 
-Com Iris, você pode acompanhar as promessas dos representantes políticos, comparar-se com eles ideologicamente e simplificar o entendimento de propostas importantes no cenário nacional. Conheça de verdade quem te representa, junte-se a essa iniciativa!
+> Acesse o repositório principal: [Iris](https://github.com/CaioMtho/Iris)
+
+## Índice
+- [Visão Geral do Projeto](VisaoGeral.md)  
+- [Instalação e Configuração](Instalacao.md)  
+- [Contribuindo para o Iris](Contribuindo.md)  
+- [Arquitetura e Estrutura](Arquitetura.md)  
+- [Roadmap e Etapas](Roadmap.md)  
+- [Scripts e Automações](Scripts.md)  
+- [FAQ e Suporte](FAQ.md)
 
 > Esta wiki está em construção
