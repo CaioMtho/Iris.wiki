@@ -5,10 +5,7 @@ Bem-vindo a Iris Wiki, aqui será disponibilizada a documentação deste projeto
 ## Índice
 - [Visão Geral do Projeto](VisaoGeral.md)  
 - [Instalação e Configuração](Instalacao.md)  
-- [Contribuindo para o Iris](Contribuindo.md)  
 - [Arquitetura e Estrutura](Arquitetura.md)  
-- [Roadmap e Etapas](Roadmap.md)  
-- [Scripts e Automações](Scripts.md)  
-- [FAQ e Suporte](FAQ.md)
+- [Perguntas Frequentes)](FAQ.md)
 
 > Esta wiki está em construção
