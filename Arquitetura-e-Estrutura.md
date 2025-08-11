@@ -49,6 +49,7 @@ iris/
 │   │   ├── db/
 │   │   ├── models/
 │   │   ├── services/
+│   │   ├── Dockerfile
 │   │   └── main.py
 │   ├── ml/
 │   │   ├── models/
@@ -63,10 +64,11 @@ iris/
 │   │   ├── routes/
 │   │   └── App.svelte
 │   ├── package.json
+│   ├── Dockerfile
 │   └── svelte.config.js
 ├── scripts/
 ├── CONTRIBUTING.md
-├── Dockerfile
+├── docker-compose.yml
 └── README.md
 ```
 
